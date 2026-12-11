@@ -1,0 +1,6 @@
+{
+  "name": "Formular de feedback pentru elevi",
+  "description": "Platformă interactivă și confidențială de reflecție și feedback pentru proiectele școlare ale elevilor, cu centralizare locală și export CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
